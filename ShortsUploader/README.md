@@ -44,7 +44,7 @@ On first upload the app will open your browser for OAuth consent. After granting
 1. Go to [Meta for Developers](https://developers.facebook.com/).
 2. Create an app (type: **Business**).
 3. Add the **Pages** and **Video** products.
-4. Generate a **Page Access Token** with `pages_manage_posts`, `pages_read_engagement`, and `publish_video` permissions.
+4. Generate a **Page Access Token** with `pages_manage_posts` and `pages_read_engagement` permissions.
 5. Copy your **Page ID** from your Facebook Page's *About* section.
 6. Enter both in **Settings > Credentials**.
 
